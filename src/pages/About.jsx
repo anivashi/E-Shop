@@ -7,7 +7,7 @@ export default function About() {
 
       <div className="max-w-3xl mx-auto text-gray-600 leading-relaxed space-y-4 text-sm md:text-base">
         <p>
-          Welcome to <span className="font-semibold text-gray-800">SummuSuchchu Mall</span> — 
+          Welcome to <span className="font-semibold text-gray-800">E-Mall</span> — 
           your trusted online shopping destination! We are committed to bringing you
           a seamless, fun, and secure shopping experience with a wide range of high-quality
           products across multiple categories.
